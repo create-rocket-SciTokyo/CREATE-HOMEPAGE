@@ -39,7 +39,7 @@ export default function CrowdfundingBanner() {
         <div className="flex shrink-0 flex-col gap-4 sm:flex-row sm:items-center md:flex-col md:items-end lg:flex-row lg:items-center">
           <div className="font-mono text-sm text-gray-400">
             <span className="mr-2 text-xs uppercase tracking-wider">{t.fundPage.bannerp.period}</span>
-            <span className="text-xl font-bold text-white">11/22~12/20</span>
+            <span className="text-xl font-bold text-white">12/8～1/8</span>
           </div>
 <div className="font-mono text-sm text-gray-400"><span className="mr-2">{t.fundPage.bannerp.goalFunds}</span><span className="font-bold text-white">{t.fundPage.bannerp.goalFundsNumber}</span></div>
           <Link

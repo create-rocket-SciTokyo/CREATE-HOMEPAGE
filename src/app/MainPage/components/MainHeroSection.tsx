@@ -156,7 +156,7 @@ export default function MainHeroSection() {
                         <div className="mt-6 flex flex-wrap gap-3 text-[10px] uppercase tracking-[0.18em] text-zinc-200 md:text-xs">
                             <div className="rounded-full border border-white/15 bg-white/5 px-3 py-2">
                                 <span className="mr-2 text-zinc-400">{t.fundPage.bannerp.period}</span>
-                                <span className="font-bold text-white">11/22~12/20</span>
+                                <span className="font-bold text-white">12/8～1/8</span>
                             </div>
 <div className="font-mono text-sm text-gray-400"><span className="mr-2">{t.fundPage.bannerp.goalFunds}</span><span className="font-bold text-white">{t.fundPage.bannerp.goalFundsNumber}</span></div>
                         </div>
