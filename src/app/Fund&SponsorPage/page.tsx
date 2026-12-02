@@ -58,7 +58,7 @@ export default function FundPage() {
 
                 <div className="mb-8 text-sm font-mono uppercase tracking-wider text-gray-400">
                   <span className="mr-3 text-gray-500">{t.fundPage.bannerp.period}</span>
-                  <span className="text-lg font-bold text-white">11/22~12/20</span>
+                  <span className="text-lg font-bold text-white">12/8～1/8</span>
                 </div>
 <div className="font-mono text-sm text-gray-400"><span className="mr-2">{t.fundPage.bannerp.goalFunds}</span><span className="font-bold text-white">{t.fundPage.bannerp.goalFundsNumber}</span></div>
 
