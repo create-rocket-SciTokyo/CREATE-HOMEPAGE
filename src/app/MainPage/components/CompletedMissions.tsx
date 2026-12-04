@@ -48,13 +48,6 @@ const completedMissions: CompletedMission[] = [
     status: "failure"
   },
   {
-    mission: "C-73J",
-    launchSite: "KADA,WAKAYAMA",
-    launchDate: "SEP 28, 2024",
-    payload: "Micro-Gravity Lab",
-    status: "failure"
-  },
-  {
     mission: "C-79J",
     launchSite: "KADA,WAKAYAMA",
     launchDate: "MAR 25, 2024",
