@@ -60,7 +60,7 @@ export default function FundPage() {
                   <span className="mr-3 text-gray-500">{t.fundPage.bannerp.period}</span>
                   <span className="text-lg font-bold text-white">12/8～1/8</span>
                 </div>
-<div className="font-mono text-sm text-gray-400"><span className="mr-2">{t.fundPage.bannerp.goalFunds}</span><span className="font-bold text-white">{t.fundPage.bannerp.goalFundsNumber}</span></div>
+                <div className="font-mono text-sm text-gray-400"><span className="mr-2">{t.fundPage.bannerp.goalFunds}</span><span className="font-bold text-white">{t.fundPage.bannerp.goalFundsNumber}</span></div>
 
 
 
@@ -74,12 +74,12 @@ export default function FundPage() {
                 </div>
                 <div className="flex items-center gap-3 mt-6 text-gray-400 font-mono text-sm border-l-2 border-emerald-500/30 pl-4">
                   <Users className="w-4 h-4" />
-                    <span>{t.fundPage.bannerp.supporters}: <span className="text-white font-bold">0</span></span>
+                  <span>{t.fundPage.bannerp.supporters}: <span className="text-white font-bold">0</span></span>
                 </div>
 
               </div>
 
-            
+
               {/*light column*/}
               <div className="lg:col-span-7 relative z-10 lg:pl-12 lg:border-l border-white/10 lg:self-stretch lg:flex lg:items-center">
                 <div className="prose prose-invert max-w-none">
@@ -98,6 +98,15 @@ export default function FundPage() {
                       {paragraph}
                     </p>
                   ))}
+                  <a
+                    href="https://readyfor.jp/projects/createrocket_2026"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center justify-center gap-2 rounded-full border border-emerald-400/50 bg-emerald-400 px-5 py-3 text-sm font-bold uppercase tracking-[0.2em] text-black transition hover:bg-emerald-300"
+                  >
+                    CROWDFUNDING PAGE
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -109,7 +118,7 @@ export default function FundPage() {
               {/* Left Column: Impact Numbers */}
               <div className="lg:col-span-5 relative z-10 pt-8">
 
-                
+
                 <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tighter mb-4 leading-none">
                   {t.fundPage.banner.title}
                   <br />
@@ -119,14 +128,14 @@ export default function FundPage() {
                 </h1>
 
                 <div className="mt-12">
-                <div className="text-sm text-gray-500 font-mono uppercase tracking-wider mb-2">
-                  {t.fundPage.banner.totalFunds}
-                </div>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-5xl md:text-8xl font-light text-white font-mono tracking-tighter">
-                    ¥3,660,000
-                  </span>
-                </div>
+                  <div className="text-sm text-gray-500 font-mono uppercase tracking-wider mb-2">
+                    {t.fundPage.banner.totalFunds}
+                  </div>
+                  <div className="flex items-baseline gap-2">
+                    <span className="text-5xl md:text-8xl font-light text-white font-mono tracking-tighter">
+                      ¥3,660,000
+                    </span>
+                  </div>
                   <div className="flex items-center gap-3 mt-6 text-gray-400 font-mono text-sm border-l-2 border-emerald-500/30 pl-4">
                     <Users className="w-4 h-4" />
                     <span>{t.fundPage.banner.supporters}: <span className="text-white font-bold">117</span></span>
