@@ -102,9 +102,9 @@ export default function FundPage() {
                     href="https://readyfor.jp/projects/createrocket_2026"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group inline-flex items-center justify-center gap-2 rounded-full border border-emerald-400/50 bg-emerald-400 px-5 py-3 text-sm font-bold uppercase tracking-[0.2em] text-black transition hover:bg-emerald-300"
+                    className="group mt-2 inline-flex w-full items-center justify-center gap-3 rounded-full border border-emerald-300 bg-emerald-400 px-8 py-4 text-base font-bold text-black shadow-lg shadow-emerald-400/25 transition hover:bg-emerald-300 hover:shadow-emerald-400/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-300 sm:w-auto"
                   >
-                    CROWDFUNDING PAGE
+                    {t.fundPage.banner.archiveLink}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </a>
                 </div>
@@ -165,17 +165,6 @@ export default function FundPage() {
                     <span className="text-gray-600">+107 others</span>
                   </div>
 
-                  <div className="pt-12 flex items-center gap-6">
-                    <a
-                      href="https://readyfor.jp/projects/150087/announcements/354896"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 text-white bg-white/5 hover:bg-white/10 border border-white/10 px-6 py-3 rounded-full transition-all group"
-                    >
-                      <span className="text-sm font-mono tracking-wider uppercase">{t.fundPage.banner.archiveLink}</span>
-                      <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </a>
-                  </div>
                 </div>
               </div>
 
