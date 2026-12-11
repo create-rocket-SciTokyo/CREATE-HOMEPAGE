@@ -12,10 +12,6 @@ type Sponsor = {
 }
 
 const sponsors: Sponsor[] = [
-  { name: "サイレックス・テクノロジー株式会社", logo: "/silex.png", url: "https://example.com", id: "01" },
-  { name: "工機ホールディングス株式会社", logo: "/hikoki.jpg", url: "https://example.com", id: "02" },
-  { name: "ZONeエナジー", logo: "/zone.jpg", url: "https://example.com", id: "03" },
-  { name: "NEWS COMPANY", logo: "/newscompany.png", url: "https://example.com", id: "04" },
   { name: "ANSYS", logo: "/ANSYS_logo_whiteback.png", url: "https://www.ansys.com/ja-jp", id: "05" },
   { name: "JLCPCB", logo: "/JLCPCB.jpg", url: "https://jlcpcb.com/jp", id: "06" },
 ]
@@ -61,7 +57,7 @@ export default function Sponsors() {
               <h3 className="text-xl font-bold tracking-tight">{t.fundPage.sponsors.active}</h3>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {sponsors.map((sponsor) => (
                 <a
                   key={sponsor.name}
