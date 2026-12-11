@@ -371,7 +371,7 @@ export const projectsData = [
     name: "C-107m",
     period: "2027/08（予定）",
     category: "ロケット",
-    thumbnail: "N/A",
+    thumbnail: "/C-107M-integrated.png",
     altitude: "N/A",
     length: "N/A",
     weight: "N/A",

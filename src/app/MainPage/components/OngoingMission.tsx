@@ -32,7 +32,7 @@ export default function OngoingMissions() {
       name: t.topPage.ongoing.missions[1].name,
       // timeOnOrbit: t.topPage.ongoing.missions[1].time,
       caption: t.topPage.ongoing.missions[1].caption,
-      image: "/IMG_0260.jpg", // Avionics
+      image: "/C-107M-integrated.png", // C-107M
       launchSchedule: "2027.08"
     }
   ];
@@ -98,7 +98,7 @@ export default function OngoingMissions() {
                     src={mission.image}
                     alt={mission.name}
                     fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-105 grayscale group-hover:grayscale-0"
+                    className={`${mission.image === "/C-107M-integrated.png" ? "object-contain bg-white" : "object-cover"} transition-transform duration-700 group-hover:scale-105 grayscale group-hover:grayscale-0`}
                   />
                   <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors" />
                 </div>

@@ -186,7 +186,7 @@ export default function ProjectsPage() {
                       src={project.thumbnail && project.thumbnail !== "N/A" ? project.thumbnail : "/placeholder.svg"}
                       alt={project.name}
                       fill
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      className={`${project.id === "29" ? "object-contain bg-white" : "object-cover"} transition-transform duration-700 group-hover:scale-105`}
                     />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500" />
                   </div>
